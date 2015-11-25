@@ -7,3 +7,6 @@ Please read more here:
 * [[Introduction]]
 * [[Setup]]
 * [[Usage]]
+
+* [Credits](../../blob/master/CREDITS.txt)
+* [License](../../blob/master/LICENSE)
