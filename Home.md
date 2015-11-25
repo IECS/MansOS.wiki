@@ -8,5 +8,5 @@ Please read more here:
 * [[Setup]]
 * [[Usage]]
 
-* [Credits](../../blob/master/CREDITS.txt)
-* [License](../../blob/master/LICENSE)
+* [Credits](../blob/master/CREDITS.txt)
+* [License](../blob/master/LICENSE)
