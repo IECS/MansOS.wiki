@@ -1,10 +1,12 @@
 # Getting Started with MansOS - Blink application
 
-Let us write a simple application in MansOS that blinks an LED once a second. We call the application Blink, and it is also avaliable at the `MansOS/apps/demo/Blink`
+Let us write a simple application in MansOS that blinks an LED once a second. We call the application Blink, and it is also available at the `MansOS/apps/demo/Blink`
 There will be three files that need to be created:
-* Makefile - that sets the 
-* config - may be ommitted for simple projects, but needed to enable or disable support for certain features in the code, such as radio or LEDs.
-* main.c - the main source code, described in detail here
+* Makefile - that sets the rules for building the application
+* config - to enable or disable support for certain features in the code, such as radio or LEDs.
+* main.c - the main source code
+
+Each of these files is described in detail below.
 
 ## Makefile
 `Makefile` configures the rules for building the whole project. It can be quite simple here and refer to the main Makefile of the MansOS system like this:
@@ -12,7 +14,7 @@ There will be three files that need to be created:
     # Sources are all project source files, excluding MansOS files
     SOURCES = main.c
     
-    # Module is the name of the main module built by this makefile
+    # Module is the name of the main module built by this Makefile
     APPMOD = Blink
     
     # --------------------------------------------------------------------
