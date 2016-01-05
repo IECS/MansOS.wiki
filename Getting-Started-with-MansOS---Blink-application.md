@@ -29,13 +29,13 @@ Each of these files is described in detail below.
 
 
 ## config
-`[config](../tree/master/apps/demo/Blink/config)` is a text file, where every supported feature can be turned on or off by adding 'y' or 'n' to the feature name. For the Blink application it is sufficient to enable the LEDs feature, like this:
+The [`config`](../tree/master/apps/demo/Blink/config) file is a text file, where every supported feature can be turned on or off by adding 'y' or 'n' to the feature name. For the Blink application it is sufficient to enable the LEDs feature, like this:
 
     USE_LEDS=y
 
 ## main.c
 
-The `[main.c](../tree/master/apps/demo/Blink/main.c)` source code file has the `appMain()` function that is the starting (entry) point of the application. First we include the standard MansOS header file "`[stdmansos.h](../tree/master/mos/include/stdmansos.h)`". 
+The [main.c](../tree/master/apps/demo/Blink/main.c) source code file has the `appMain()` function that is the starting (entry) point of the application. First we include the standard MansOS header file [stdmansos.h](../tree/master/mos/include/stdmansos.h). 
 Then we write the `appMain()` function, that can have initialization code, not used here, and the main infinite loop realized as `while(1)`. The loop contains two things: it toggles the statuss of the default LED of the hardware platform from on to off or from off to on, and delays the execution for 1 second, or 1000 milliseconds in other words.
 
     #include "stdmansos.h"
@@ -55,4 +55,4 @@ Then we write the `appMain()` function, that can have initialization code, not u
 Simple, experimental applications often are not using the watchdog timer. In fact, it needs to be disabled, or it will restart the system after a while, or it needs to be reset periodically.
 By default MansOS kernel disables the watchdog timer using a watchdogStop() call, so it is taken care of.
 
-Once you work on the serious and robust applications, you may want to use the watchdog timer to prevent unintended hangups of the system. Then you can use the watchdog timer functions as declared in `[MansOS/mos/include/watchdog.h](../tree/master/mos/include/watchdog.h)`
+Once you work on the serious and robust applications, you may want to use the watchdog timer to prevent unintended hangups of the system. Then you can use the watchdog timer functions as declared in [MansOS/mos/include/watchdog.h](../tree/master/mos/include/watchdog.h)
