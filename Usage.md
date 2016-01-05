@@ -1,7 +1,8 @@
-Note, you can ask MansOS to provide the list of targets and options as follows:
+Note, you can ask MansOS to provide the list of targets and options or help as follows:
 
-    make help
     make targets
+    make options
+    make help
 
 Development flow for using MansOS is usually as follows:
 
