@@ -29,7 +29,7 @@ Each of these files is described in detail below.
 
 
 ## config
-The [`config`](../tree/master/apps/demo/Blink/config) file is a text file, where every supported feature can be turned on or off by adding 'y' or 'n' to the feature name. For the Blink application it is sufficient to enable the LEDs feature, like this:
+The [config](../tree/master/apps/demo/Blink/config) file is a text file, where every supported feature can be turned on or off by adding 'y' or 'n' to the feature name. For the Blink application it is sufficient to enable the LEDs feature, like this:
 
     USE_LEDS=y
 
