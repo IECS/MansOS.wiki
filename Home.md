@@ -7,6 +7,7 @@ Please read more here:
 * [[Introduction]]
 * [[Setup]]
 * [[Usage]]
+* [[Getting-Started-with-MansOS---Blink-application]]
 
 ----
 * [Credits](../blob/master/CREDITS.txt)
