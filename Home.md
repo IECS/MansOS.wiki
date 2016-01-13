@@ -14,7 +14,7 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 
 ## Reference
 
-* [LEDs](Reference: LEDs)
+* [LEDs](Reference - LEDs)
 * [Timers](Reference::Timers)
 * [Radio](Reference::Radio)
 * [Serial ports](Reference::Serial)
