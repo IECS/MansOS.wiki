@@ -2,13 +2,13 @@ LEDs can be turned on and off at will. They are used to give feedback to the use
 
 For a simple example using LEDs look at the [[Blink application description|Apps::Blink]] - [or at: MansOS/apps/demo/Blink](../tree/master/apps/demo/Blink)
 
-LED names and aliases are defined in the respective platform's directory, in ledlist.h file.
+LED names and aliases are defined in the respective platform's directory, in ledslist.h file.
 
 However, the functions they support are created in [MansOS/mos/include/leds.h](../tree/master/mos/include/leds.h)
 
 ## LED functions
 ### Individual LEDs
-For example, the redLed has the following functions avalable:
+For example, the `redLed` has the following functions available:
 
     void redLedInit(void)
     void redLedSet(uint8_t val)
