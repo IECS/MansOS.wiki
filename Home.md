@@ -21,6 +21,7 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 * [[Serial ports|Ref::Serial]]
 * [[SPI|Ref::SPI]]
 * [[I2C|Ref::I2C]]
+* [[ADC|Ref::ADC]]
 
 ## Credits and License
 * [Credits](../blob/master/CREDITS.txt)
