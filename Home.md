@@ -1,4 +1,4 @@
-Welcome to the MansOS wiki!
+# Welcome to MansOS!
 
 MansOS is an operating system for wireless sensor networks (WSN) and other resource-constrained embedded systems.
 
@@ -19,9 +19,9 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 * [[Timers|Ref::Timers]] and Alarms
 * [[Radio|Ref::Radio]]
 * [[Serial ports|Ref::Serial]]
+* [[ADC|Ref::ADC]]
 * [[SPI|Ref::SPI]]
 * [[I2C|Ref::I2C]]
-* [[ADC|Ref::ADC]]
 
 ## Credits and License
 * [Credits](../blob/master/CREDITS.txt)
