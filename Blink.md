@@ -1,6 +1,6 @@
 # Getting Started with MansOS - Blink application
 
-Let us write a simple application in MansOS that blinks an LED once a second. We call the application Blink, and it is also available at the [MansOS/apps/demo/Blink](../tree/master/apps/demo/Blink)
+Let us write a simple application in MansOS that blinks an LED once a second. We call the application Blink, and it is also available at the [MansOS/apps/demo/Blink](../../tree/master/apps/demo/Blink)
 There will be three files that need to be created:
 * Makefile - that sets the rules for building the application
 * config - to enable or disable support for certain features in the code, such as radio or LEDs.
