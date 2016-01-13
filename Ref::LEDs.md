@@ -1,6 +1,6 @@
 LEDs can be turned on and off at will. They are used to give feedback to the users by shining a light of certain color, or not.
 
-For a simple example using LEDs look at the [[Blink application|Apps::Blink]] - [or source: MansOS/apps/demo/Blink](../tree/master/apps/demo/Blink)
+For a simple example using LEDs look at the [[Blink application description|Apps::Blink]] - [or at: MansOS/apps/demo/Blink](../tree/master/apps/demo/Blink)
 
 LED names and aliases are defined in the respective platform's directory, in ledlist.h file.
 
@@ -9,6 +9,7 @@ However, the functions they support are created in [MansOS/mos/include/leds.h](.
 ## LED functions
 ### Individual LEDs
 For example, the redLed has the following functions avalable:
+
     uint_t redLedMask(void)
     uint_t redLedGet(void)
     void redLedSet(uint8_t val)
@@ -26,24 +27,24 @@ Every LED also has the following constants (enums) associated with it:
 
 * Initialize the LED pins, turn them off 
 
-    void initLeds()
+        void initLeds()
 
 * Set LEDs from a bitmask
 
-    void ledsSet(uint_t led_bitmask)
+        void ledsSet(uint_t led_bitmask)
 
 * Which LEDs are on? Returns a bitmask with the status of all LEDs
 
-    uint_t ledsGet(void)
+        uint_t ledsGet(void)
 
 * Turn LEDs on using a bitmask
 
-    ledsOn(led_bitmask)
+        ledsOn(led_bitmask)
 
 * Turn LEDs off using a bitmask
 
-    ledsOff(led_bitmask)
+        ledsOff(led_bitmask)
 
 * Toggle LEDs using a bitmask
 
-    ledsToggle(led_bitmask)
+        ledsToggle(led_bitmask)
