@@ -2,8 +2,8 @@ Alarms (timers) are used for waiting for a certain time. There are also features
 
 # Location
 
-* [mos/include/alerts.h](../mos/include/alerts.h)
-* [mos/include/timing.h](../mos/include/timing.h)
+* [mos/include/alerts.h](../tree/master/mos/include/alerts.h)
+* [mos/include/timing.h](../tree/master/mos/include/timing.h)
 
 # Functions
 ## Setting Alarms
