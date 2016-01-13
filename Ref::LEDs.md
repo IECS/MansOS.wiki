@@ -10,13 +10,13 @@ However, the functions they support are created in [MansOS/mos/include/leds.h](.
 ### Individual LEDs
 For example, the redLed has the following functions avalable:
 
-    uint_t redLedMask(void)
-    uint_t redLedGet(void)
+    void redLedInit(void)
     void redLedSet(uint8_t val)
     void redLedOn(void)
     void redLedOff(void)
     void redLedToggle(void)
-    void redLedInit(void)
+    uint_t redLedGet(void)
+    uint_t redLedMask(void)
 
 Every LED also has the following constants (enums) associated with it:
 
