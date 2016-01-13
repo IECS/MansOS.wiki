@@ -16,7 +16,7 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 
 * [[LEDs|Ref::LEDs]]
 * [[Delay|Ref::Delay]] - busy-waiting 
-* [[Timers|Ref::Timers]] and Alarms
+* [[Timers and Alarms|Ref::Timers and Alarms]]
 * [[Radio|Ref::Radio]]
 * [[Serial ports|Ref::Serial]]
 * [[ADC|Ref::ADC]]
