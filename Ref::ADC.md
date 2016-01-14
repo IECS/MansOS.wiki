@@ -6,31 +6,31 @@ Analog to Digital Converter (ADC) allows reading an analog, for example, sensor 
 
 # Functions
 * Turn ADC on
-'''C
+```C
 void adcOn(void)
 ```
 * Turn ADC off
-'''C
+```C
 void adcOff(void)
 ```
 * Read a specific ADC channel
-'''C
+```C
 uint16_t adcRead(uint8_t channel)
 ```
 * Set a specifc ADC channel as the currently active
-'''C
+```C
 void adcSetChannel(uint8_t channel)
 ```
 * Read the currently active ADC channel (must be selected with adcSetChannel()!)
-'''C
+```C
 uint16_t adcReadFast(void)
 ```
 * Get the number of total ADC channels
-'''C
+```C
 uint_t adcGetChannelCount(void)
 ```
 * Init the ADC (done by the kernel)
-'''C
+```C
 void adcInit(void)
 ```
 
