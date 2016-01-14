@@ -31,14 +31,14 @@ void appMain(void)
 }
 ```
 
-# Receiving messages
+## Receiving messages
 
 The messages could be received on the other end of the serial port, e.g. the PC that the device is connected to.
 
 MansOS includes a python program that allows viewing the incoming stream on the serial port:
 [/tools/serial/ser.py](../tree/master/tools/serial/ser.py)
 
-The list of options, such as the port and baud rate, is available by running:
-    ./ser.py -h
+The list of options, such as the port and baud rate, is available by using -h or --help switch:
+    $> ser.py -h
 
-As alternative, any serial console application can be used, such as gtk-term, minicom, or an application written by you. Just remember to set the correct port, baud rate and other parameters.
+As alternative, any serial console application can be used, such as _gtkterm_, _minicom_, or an application written by you. Just remember to set the correct port, baud rate and other parameters.
