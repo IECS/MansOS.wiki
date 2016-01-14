@@ -10,13 +10,13 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 
 ## Getting Started with MansOS 
 
-* [[Applications - Blink|Apps::Blink]]
+* [[The first application - Blink|Apps::Blink]]
 * [[Printing messages]] - to a serial port
 
 ## Reference
 
 * [[LEDs|Ref::LEDs]]
-* [[Delay|Ref::Delay]] - busy-waiting 
+* [[Delay|Ref::Delay]] (busy-waiting)
 * [[Serial ports|Ref::Serial]]
 * [[Radio|Ref::Radio]]
 * [[ADC|Ref::ADC]]
