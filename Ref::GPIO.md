@@ -58,7 +58,7 @@ void pinWrite( port, pin, value );
 // Write the whole port at once
 #define portWrite( po, val )
 
-Interrupts
+// === Interrupts ===
 // Enable interrupt on a digital pin
 #define pinEnableInt( po, pi )
 // Disable interrupt on a digital pin
