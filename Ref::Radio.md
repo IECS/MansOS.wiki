@@ -109,3 +109,5 @@ The following are defined in the radio_hal.h for each radio chip or platform
 ```
 
 # Example
+The following example uses radio and serial port interfaces to forward data packets:
+[mos/apps/demo/PrintRadio](../tree/master/mos/apps/demo/PrintRadio)
