@@ -76,4 +76,4 @@ uint_t serialSetPacketReceiveHandle(uint8_t id, SerialCallback_t cb,
 # Example
 
 The following example uses radio and serial port interfaces to forward data packets:
-[mos/apps/demo/PrintRadio](../tree/master/mos/apps/demo/PrintRadio)
+[apps/demo/PrintRadio](../tree/master/apps/demo/PrintRadio)
