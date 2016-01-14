@@ -49,3 +49,7 @@ Alarms (timers) are used for waiting for a certain time. There are also features
         uint32_t getSyncTimeMs()
         uint64_t getSyncTimeMs64()
         uint32_t getSyncTimeSec()
+
+# Example
+
+The example code using alarms and timers is avalable here: [/apps/test/AlarmTest](../tree/master//apps/test/AlarmTest)
