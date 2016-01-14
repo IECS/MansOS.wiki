@@ -3,6 +3,7 @@ Radio interface allows for transmitting and receiving data over a wireless chann
 # Location
 
 * [mos/include/radio.h](../tree/master/mos/include/radio.h)
+* [mos/arch/radio_hal.h](../tree/master/mos/arch/radio_hal.h)
 
 # Functions
 
