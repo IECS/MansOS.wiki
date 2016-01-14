@@ -7,24 +7,25 @@ This is how you do it:
 
 ## Example
 
-#include "stdmansos.h"
-
 In the following example we read ADC value and print it using `PRINTF()` to the serial port. The default data transmission (Baud) rate is determined by the platform. We also print a plain text - a newline.
 
-    void appMain(void)
-    {
-        uint16_t channel = 0;
-        uint16_t val;
+```C
+#include "stdmansos.h"
 
-        adcInit();
+void appMain(void)
+{
+    uint16_t channel = 0;
+    uint16_t val;
 
-        for (;;) {                   // Loop forever
-            val = adcRead(channel);  // Read ADC value
+    adcInit();
 
-            PRINTF("\t%i", val);     // Print value
-            PRINTF("\n");            // Print text (a newline)
+    for (;;) {                   // Loop forever
+        val = adcRead(channel);  // Read ADC value
 
-            mdelay(1000);            // Wait 1 second
-        }
+        PRINTF("\t%i", val);     // Print value
+        PRINTF("\n");            // Print text (a newline)
+
+        mdelay(1000);            // Wait 1 second
     }
-
+}
+```
