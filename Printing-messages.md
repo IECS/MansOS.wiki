@@ -2,6 +2,7 @@ In MansOS you can easily print text messages to serial port. Actually, you could
 [MasnOS/apps/demo/PrintADC](../tree/main/apps/demo/PrintADC)
 
 This is how you do it:
+
 1. include `stdmansos.h`
 2. use `PRINTF(...)` wherever you need to print. The syntax is similar to the popular printf() function, including the codes for the parameter types and escape codes.
 
