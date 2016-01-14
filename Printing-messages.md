@@ -1,5 +1,5 @@
 In MansOS you can easily print text messages to serial port. Actually, you could print to radio as well. This makes debugging much easier. An example of this is in the PrintADC demo application, available here:
-[MasnOS/apps/demo/PrintADC](../tree/main/apps/demo/PrintADC)
+[MasnOS/apps/demo/PrintADC](../tree/master/apps/demo/PrintADC)
 
 This is how you do it:
 
@@ -30,3 +30,12 @@ void appMain(void)
     }
 }
 ```
+
+# Receiving messages
+
+The messages could be received on the other end of the serial port, e.g. the PC that the device is connected to.
+
+MansOS includes a python program that allows viewing the incoming stream on the serial port:
+[/tools/serial/ser.py](/tools/serial/ser.py)
+
+but really any serial console can be used for that. Just remember to set the correct port, baud rate and other parameters.
