@@ -81,7 +81,7 @@ void pinWrite( port, pin, value );
 # Example
 
 ```C
-#include "gpio_hal.h"
+#include "digital.h"
 
 int val;
 
