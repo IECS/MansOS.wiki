@@ -1,6 +1,6 @@
 # Welcome to MansOS!
 
-MansOS is an operating system for wireless sensor networks (WSN) and other resource-constrained embedded systems. The development using MansOS is done in C programming language. However, there are higher level tools available as well, such as using a domain specific language and designing a whole system in ~10 lines of code, and a puzzle-like, [Blockly](https://code.google.com/p/blockly/) based application design tool similar to [Scratch|https://scratch.mit.edu/].
+MansOS is an operating system for wireless sensor networks (WSN) and other resource-constrained embedded systems. The development using MansOS is done in C programming language. However, there are higher level tools available as well, such as using a domain specific language and designing a whole system in ~10 lines of code, and a puzzle-like, [Blockly](https://code.google.com/p/blockly/) based application design tool similar to [Scratch](https://scratch.mit.edu/).
 
 ## Introduction
 * [[About]]
