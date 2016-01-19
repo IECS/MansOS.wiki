@@ -52,4 +52,4 @@ Alarms (timers) are used for waiting for a certain time. There are also features
 
 # Example
 
-The example code using alarms and timers is available here: [/apps/tests/AlarmTest](../tree/master/apps/tests/AlarmTest)
+The example code using alarms and timers is available here: [apps/tests/AlarmTest](../tree/master/apps/tests/AlarmTest)
