@@ -22,8 +22,9 @@ void pinWrite( port, pin, value );
 
 ## All functions
 
+### Pins
+
 ```C
-// === Pins ===
 // Configure the pin in data output mode (writing possible)
 #define pinAsOutput( po, pi )
 // Configure the pin in data input mode (reading possible)
@@ -49,8 +50,9 @@ void pinWrite( port, pin, value );
 #define pinRead( po, pi )
 // Set a digital pin output to a specific value (logical 0 or 1). Interprets 'val' as a boolean
 #define pinWrite( po, pi, val )
-
-// === Ports ===
+```
+### Ports
+```C
 // Configure the whole port in output mode
 #define portAsOutput( po )
 // Configure the whole port in input mode
@@ -59,8 +61,9 @@ void pinWrite( port, pin, value );
 #define portRead( po )
 // Write the whole port at once
 #define portWrite( po, val )
-
-// === Interrupts ===
+```
+### Interrupts
+```C
 // Enable interrupt on a digital pin
 #define pinEnableInt( po, pi )
 // Disable interrupt on a digital pin
@@ -80,8 +83,21 @@ void pinWrite( port, pin, value );
 // Put a pin in data input mode and read a binary value from it
 #define digitalRead(po, pi)
 ```
+### Named pins and functions
+There is a mechanism for defining meaningful pin names that are extended with typical pin functions.
+The full list of the named pin functions is as follows:
+```C
+    static inline void nameAsOutput(void)
+    static inline void nameAsInput(void)
+    static inline uint_t nameGet(void)
+    static inline void nameWrite(uint8_t val)
+    static inline void nameHi(void)
+    static inline void nameLow(void)
+```
+
 # Example
 
+## Using port and pin number
 ```C
 #include "digital.h"
 
@@ -94,4 +110,11 @@ pinAsOutput( 3, 4 );   // Declare Port 1 pin 2 as output
 // Use pins
 val = pinRead( 1, 2);  // Read the pin value
 pinWrite( 3, 4, val);  // Write a value to the pin
+```
+
+## Using named pins
+```C
+PIN_DEFINE( myEnable, 2, 3 );
+myEnableAsOutput();
+myEnableWrite(1);
 ```
