@@ -23,6 +23,15 @@ void pinWrite( port, pin, value );
 ## All functions
 
 ```C
+// Configure the pin in data output mode (writing possible)
+#define pinAsOutput( po, pi )
+// Configure the pin in data input mode (reading possible)
+#define pinAsInput( po, pi )
+// Configure the pin in data (the default) mode. Reading/writing possible
+#define pinAsData( po, pi )
+// Configure the pin in function mode. The function depends on the MCU and the pin.
+#define pinAsFunction( po, pi )
+
 // Set a digital output pin to 1
 #define pinSet( po, pi )
 // Set a digital output pin using the pin's bitmask
@@ -39,15 +48,6 @@ void pinWrite( port, pin, value );
 #define pinRead( po, pi )
 // Set a digital pin output to a specific value (logical 0 or 1). Interprets 'val' as a boolean
 #define pinWrite( po, pi, val )
-
-// Configure the pin in data output mode (writing possible)
-#define pinAsOutput( po, pi )
-// Configure the pin in data input mode (reading possible)
-#define pinAsInput( po, pi )
-// Configure the pin in data (the default) mode. Reading/writing possible
-#define pinAsData( po, pi )
-// Configure the pin in function mode. The function depends on the MCU and the pin.
-#define pinAsFunction( po, pi )
 
 // Configure the whole port in output mode
 #define portAsOutput( po )
