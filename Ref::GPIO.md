@@ -93,9 +93,9 @@ The full list of the named pin functions is as follows:
 ```C
     static inline void nameAsOutput();
     static inline void nameAsInput();
-    static inline uint_t nameGet();
+    static inline uint_t nameRead();
     static inline void nameWrite(uint8_t val);
-    static inline void nameHi();
+    static inline void nameHigh();
     static inline void nameLow();
     static inline void nameToggle();
 ```
