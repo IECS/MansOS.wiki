@@ -23,6 +23,7 @@ void pinWrite( port, pin, value );
 ## All functions
 
 ```C
+// === Pins ===
 // Configure the pin in data output mode (writing possible)
 #define pinAsOutput( po, pi )
 // Configure the pin in data input mode (reading possible)
@@ -49,6 +50,7 @@ void pinWrite( port, pin, value );
 // Set a digital pin output to a specific value (logical 0 or 1). Interprets 'val' as a boolean
 #define pinWrite( po, pi, val )
 
+// === Ports ===
 // Configure the whole port in output mode
 #define portAsOutput( po )
 // Configure the whole port in input mode
