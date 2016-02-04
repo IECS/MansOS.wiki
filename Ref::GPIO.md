@@ -85,14 +85,19 @@ void pinWrite( port, pin, value );
 ```
 ### Named pins and functions
 There is a mechanism for defining meaningful pin names that are extended with typical pin functions.
+First, define the name for the pin with PIN_DEFINE(), then use it with the function names attached.
+```C
+    PIN_DEFINE( name, port, pin );
+```
 The full list of the named pin functions is as follows:
 ```C
-    static inline void nameAsOutput(void)
-    static inline void nameAsInput(void)
-    static inline uint_t nameGet(void)
-    static inline void nameWrite(uint8_t val)
-    static inline void nameHi(void)
-    static inline void nameLow(void)
+    static inline void nameAsOutput();
+    static inline void nameAsInput();
+    static inline uint_t nameGet();
+    static inline void nameWrite(uint8_t val);
+    static inline void nameHi();
+    static inline void nameLow();
+    static inline void nameToggle();
 ```
 
 # Example
