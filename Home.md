@@ -7,7 +7,7 @@ MansOS is an operating system for wireless sensor networks (WSN) and other resou
 * [[Introduction]]
 * [[Setup]] - installing MansOS and the toolchains
 * [[Usage]] - compilation, uploading, IDE
-* This wiki has Reference information and examples in pages starting with "Ref::"
+* Reference info and examples are in the wiki pages starting with `Ref::`
 * More examples can be found in [apps/demo][] and [apps/tests][] directories 
 
 ## Getting Started with MansOS 
