@@ -18,3 +18,16 @@ uint16_t humidityRead()
 ```C
 uint16_t temperatureRead()
 ```
+
+# Configuration
+
+In order to use sensors the following lines must be added to config file:
+
+* For solar and photosynthetic radiation
+```C
+USE_ADC=y
+```
+* For humidity and temperature
+```C
+USE_HUMIDITY=y
+```
