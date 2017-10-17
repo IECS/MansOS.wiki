@@ -46,6 +46,6 @@ MansOS/tools/IDE/IDE_launcher.py
 ```
 MansOS/tools/sublime/MansOS make.sublime-build
 ```
-and copy this file in your packages directory for the Sublime text. The directory can be found from the editor menu: `Preferences -> Browse Packages...`
+and copy this file in your Packages/User directory for the Sublime text. The directory can be found from the editor menu: `Preferences -> Browse Packages...`
 
 Then you can enable the build system by choosing `Tools -> Build System -> MansOS make`. The usage is as follows: whenever you want to make, compile, or upload your code to a device, choose `Tools -> Build Width...` or use a shortcut <key>Ctrl</key> + <key>Shift</key> + <key>B</key> and choose the desired action from the list.
