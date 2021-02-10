@@ -1,6 +1,8 @@
 ===============
+
 **This wiki is deprecated since 10.02.2021!**
 ===============
+
 **New home of MansOS Wiki is here https://github.com/edi-riga/MansOS/wiki**
 
 # Welcome to MansOS!
